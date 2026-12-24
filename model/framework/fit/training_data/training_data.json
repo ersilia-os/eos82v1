@@ -4,7 +4,7 @@
   "task": "Representation",
   "subtask": "Featurization",
   "status": "pointers_only",
-  "caveat": "The authors' curated list of 91 million SMILES is not public, and the paper does not give the date of the PubChem download. The link goes to PubChem itself, so the training set can only be rebuilt approximately.",
+  "caveat": "The authors' curated list of 91 million SMILES is not public. One of them wrote on GitHub that it was made from the public PubChem set of MoLFormer (address in note). The link goes to PubChem itself, so the training set can only be rebuilt approximately.",
   "licence_note": "PubChem gathers data from many depositors and sets no single licence, hence NOASSERTION, copied from the October record.",
   "label_origin": "none",
   "negatives": "none",
@@ -18,14 +18,14 @@
       "dataset": "PubChem compounds, curated by the SMI-TED authors (download date not given in the paper)",
       "n_compounds": 91000000,
       "label_type": "none",
-      "reason_code": "public_dataset",
-      "reason": "PubChem is public, so it is linked. The authors collected 113 million SMILES, made them canonical, and removed duplicates and invalid molecules.",
+      "reason_code": "not_released",
+      "reason": "The authors' curated list was not published, so the link goes to PubChem. They collected 113 million SMILES, made them canonical, and removed duplicates and invalid molecules.",
       "dataset_url": "https://ftp.ncbi.nlm.nih.gov/pubchem/Compound/",
       "data_license": "NOASSERTION",
       "data_license_basis": "database-terms",
       "evidence": "Paper (PMC12216393), section Pre-training data; its data availability statement offers the datasets on request only. The Hugging Face repository has the weights and MoleculeNet files, not the pretraining set. load.py uses smi-ted-Light_40.pt, the same size as the authors' file (1,155,124,350 bytes).",
       "confidence": "high",
-      "note": "The encoder was first trained on 95% of the molecules and the decoder on the other 5%; both were then trained on all of them, for 40 epochs in total."
+      "note": "The encoder was first trained on 95% of the molecules and the decoder on the other 5%; both were then trained on all of them, for 40 epochs in total. The MoLFormer set: https://ibm.ent.box.com/v/MoLFormer-data, named by an author in https://github.com/IBM/materials/issues/1."
     }
   ],
   "migration": {
